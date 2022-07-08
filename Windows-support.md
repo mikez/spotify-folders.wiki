@@ -1,5 +1,3 @@
-# Windows support
-
 There is no native Windows support at this time. That said, several have successfully run the code like so:
 
 1. **Install [Cygwin](https://en.wikipedia.org/wiki/Cygwin)**. Or a similar POSIX-compatible environment.<br>(The app currently requires `grep`, `xargs`, and pipes.)
